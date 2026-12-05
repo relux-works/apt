@@ -1,12 +1,12 @@
 Package: weightspace
-Version: 0.2.0
+Version: 0.3.0
 Architecture: amd64
 Maintainer: Relux Works, LLC <ivan@relux.works>
-Filename: pool/main/w/weightspace/weightspace_0.2.0_amd64.deb
-Size: 3743784
-MD5sum: 8e3e62579a024e33d5eb43d64c50b66d
-SHA1: 004ce41b18e376fa0bfb7e5897fcb8ca563e7e54
-SHA256: 8c3eb327416bccbaa50929e79da759a400e43bbb71d5c6e52312640f2eec218b
+Filename: pool/main/w/weightspace/weightspace_0.3.0_amd64.deb
+Size: 3785530
+MD5sum: 86f511f111be7236ecc180b80b2aacfe
+SHA1: c9afe866eb2b1a5705c5cd3a19040185773a15da
+SHA256: c9462a837b792cfaf88566263e062e4aeb05f985598eac2777f3ed410c66450e
 Section: devel
 Priority: optional
 Homepage: https://weightspaceindex.com
